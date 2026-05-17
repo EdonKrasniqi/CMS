@@ -1,0 +1,6 @@
+@a_CMSApp.Server_HostAddress = http://localhost:5294
+
+GET {{a_CMSApp.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
